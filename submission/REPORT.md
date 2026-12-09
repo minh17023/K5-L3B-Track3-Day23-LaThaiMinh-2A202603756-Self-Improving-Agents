@@ -5,7 +5,7 @@
 | Mục | Ghi nhận |
 |---|---|
 | Mode và model thực dùng | _(điền)_ |
-| Lý do chọn ngưỡng trước val | _(điền)_ |
+| Lý do chọn ngưỡng trước val | Giữ bộ ngưỡng chuẩn trong khoảng cho phép (`min_net_gain=4`, `max_broken=2`, `max_protected_broken=0`, `max_critical=0`, `max_token_increase_pct=20`, `require_significance=false`, `alpha=0.10`, `smoke_required=3`) để đảm bảo mức tăng ròng tối thiểu +10 pp trên 40 cặp, không làm hỏng bài protected hay gây lỗi hệ thống, đồng thời tránh tăng token quá 20% bằng cách nhồi context. |
 | Có dùng ứng viên mẫu hoặc sửa tay không | _(điền)_ |
 
 ## Bảng từ bằng chứng
